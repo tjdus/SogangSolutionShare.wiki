@@ -3,9 +3,11 @@
 ![screencapture-sogangsolutionshare-login-2024-07-09-19_07_02](https://github.com/tjdus/SogangSolutionShare/assets/53164852/741c49ca-82d1-41b8-bc6a-51a8b52d0b5f)
 
 ## 회원가입 페이지
-
+### 이메일 입력
 ![screencapture-sogangsolutionshare-makeAccount-2024-07-09-19_07_30](https://github.com/tjdus/SogangSolutionShare/assets/53164852/2a127c4c-23f1-45e0-9a55-13daafc55581)
+### 이메일 인증
 ![IMG_KEEP_1720519756](https://github.com/tjdus/SogangSolutionShare/assets/53164852/d0ab9835-af3d-47ce-a7ef-3afdc599919e)
+### 정보 입력
 ![screencapture-sogangsolutionshare-makeAccount-2024-07-09-19_10_32](https://github.com/tjdus/SogangSolutionShare/assets/53164852/6356d329-421b-45c6-a15f-87b002d21a91)
 
 ## 홈
@@ -15,7 +17,7 @@
 ### 제목 및 내용 검색/카테고리 검색
 ![screencapture-sogangsolutionshare-board-2024-07-09-18_52_24](https://github.com/tjdus/SogangSolutionShare/assets/53164852/752ed75c-79a6-47df-900f-fbec6bd3a5bc)
 
-# 질문 페이지
+## 질문 상세보기 페이지
 
 ![screencapture-sogangsolutionshare-question-2024-07-09-18_53_51](https://github.com/tjdus/SogangSolutionShare/assets/53164852/759ed423-6318-45e8-85be-a0ca892b6f46)
 
